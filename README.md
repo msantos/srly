@@ -1,3 +1,6 @@
+[![Package Version](https://img.shields.io/hexpm/v/srly)](https://hex.pm/packages/srly)
+[![Hex Docs](https://img.shields.io/badge/hex-docs)](https://hexdocs.pm/srly/)
+
 srly is a native interface to serial devices for Erlang, known to work
 on Mac OS X, FreeBSD and Linux.
 
