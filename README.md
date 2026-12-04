@@ -11,7 +11,7 @@ low level control of the serial device.
 
 ## COMPILING
 
-```
+```bash
 rebar3 compile
 ```
 
@@ -283,7 +283,7 @@ serctl:termios(Termios) -> #termios{} | binary()
 
 * Connect to an Arduino at 9600
 
-  ```
+  ```erlang
     % Open the serial device
     {ok, FD} = serctl:open("/dev/ttyUSB0"),
 
@@ -310,7 +310,7 @@ serctl:termios(Termios) -> #termios{} | binary()
 
 * Resetting DTR/RTS
 
-  ```
+  ```erlang
     TIOCMGET = serctl:constant(tiocmget),
     TIOCMSET = serctl:constant(tiocmset),
     TIOCM_DTR = serctl:constant(tiocm_dtr),
